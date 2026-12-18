@@ -4,6 +4,42 @@ title: "Media & Outreach"
 
 ## Television & Interviews
 
+::: {.d-flex .flex-wrap .align-items-center .gap-4 .mb-4}
+::: {style="flex: 1 1 22rem; min-width: 0;"}
+### Student cancer research at iGEM {#tv100}
+
+**TV100 · Autumn 2022**
+
+I spoke with journalist Maria Anagnostidou about student research at Aristotle University of Thessaloniki and the international iGEM competition.
+
+*Interview in Greek · 5 min*
+:::
+
+::: {style="flex: 1 1 19rem; min-width: 0;"}
+```{=html}
+<div class="position-relative rounded-3 overflow-hidden shadow-sm">
+  <video id="tv100-video" class="d-block w-100" style="aspect-ratio:16/9;background:#101927" controls playsinline preload="none" poster="images/tv100.webp" aria-label="TV100 interview with Maria Anagnostidou in Greek">
+    <source src="videos/tv100.mp4" type="video/mp4">
+    <a href="videos/tv100.mp4">Open the TV100 interview</a>
+  </video>
+  <button type="button" hidden id="tv100-play" class="btn btn-dark position-absolute top-50 start-50 translate-middle rounded-pill px-3 shadow" aria-label="Play TV100 interview"><span aria-hidden="true">▶</span> Play</button>
+</div>
+<script>
+(() => {
+  const video = document.getElementById('tv100-video');
+  const button = document.getElementById('tv100-play');
+  button.hidden = false;
+  button.onclick = () => video.play().catch(() => { button.hidden = true });
+  video.onplay = () => { button.hidden = true };
+  video.onended = () => { button.hidden = false };
+})();
+</script>
+```
+:::
+:::
+
+---
+
 ::: {.d-flex .flex-wrap .align-items-center .gap-4}
 ::: {style="flex: 1 1 22rem; min-width: 0;"}
 ### iGEM Thessaloniki on Greek public television
