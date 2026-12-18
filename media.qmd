@@ -8,7 +8,7 @@ title: "Media & Outreach"
 ::: {style="flex: 1 1 22rem; min-width: 0;"}
 ### iGEM Thessaloniki on Greek public television
 
-**ERT · Όμικρον Τρία · 2022**
+**ERT · Omicron Three · 2022**
 
 Ahead of the 2022 iGEM competition in Paris, I spoke with ERT about **Theriac**, our project at Aristotle University of Thessaloniki. Our team explored how synthetic biology could help detect and treat glioblastoma, an aggressive form of brain cancer.
 
