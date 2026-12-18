@@ -2,16 +2,25 @@
 title: "Media & Outreach"
 ---
 
-This page will feature selected television appearances, interviews, media coverage, and public engagement activities.
-
 ## Television & Interviews
 
-Details and links to verified appearances will be added.
+::: {.d-flex .flex-wrap .align-items-center .gap-4}
+::: {style="flex: 1 1 22rem; min-width: 0;"}
+### iGEM Thessaloniki on Greek public television
 
-## Press & Online Coverage
+**ERT · Όμικρον Τρία · 2022**
 
-Selected articles and media mentions will be added.
+Ahead of the 2022 iGEM competition in Paris, I spoke with ERT about **Theriac**, our project at Aristotle University of Thessaloniki. Our team explored how synthetic biology could help detect and treat glioblastoma, an aggressive form of brain cancer.
 
-## Public Engagement
+[Watch the report on YouTube (in Greek)](https://www.youtube.com/watch?v=PL-zCwdcYdE){target="_blank" rel="noopener noreferrer"}
+:::
 
-Outreach activities and public-facing contributions will be added.
+::: {style="flex: 1 1 19rem; min-width: 0;"}
+```{=html}
+<a href="https://www.youtube.com/watch?v=PL-zCwdcYdE" target="_blank" rel="noopener noreferrer" class="d-block position-relative rounded-3 overflow-hidden shadow-sm" aria-label="Watch Stylianos Sfondylis’s ERT interview on YouTube (in Greek)">
+  <img src="images/ert-igem-2022.png" alt="Stylianos Sfondylis during his ERT interview in the iGEM Thessaloniki lab" class="d-block w-100" style="height:auto">
+  <span aria-hidden="true" class="position-absolute top-0 end-0 m-3 rounded-pill px-3 py-1 text-white" style="background:rgba(10,28,49,.85);font-size:.85rem">▶ &nbsp;Watch</span>
+</a>
+```
+:::
+:::
