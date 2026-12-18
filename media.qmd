@@ -24,3 +24,29 @@ Ahead of the 2022 iGEM competition in Paris, I spoke with ERT about **Theriac**,
 ```
 :::
 :::
+
+## Press & Online Coverage
+
+### Mapping accessible routes at Aristotle University of Thessaloniki
+
+**Me Alla Matia · 8 January 2026**
+
+In this interview, I explain why I made a video guide to help students with disabilities find accessible entrances and navigate the Faculty of Sciences.
+
+[Read the interview in Greek](https://meallamatia.gr/apth-o-24chronos-stelios-sfondylis-eftiakse-odigo-gia-atoma-me-anapiria-kai-vravevetai-apo-tin-sthe/){target="_blank" rel="noopener noreferrer"}
+
+### Social Contribution Award for the campus accessibility guide
+
+**eMakedonia · 15 December 2025**
+
+As part of its coverage of the 2025 Excellence Awards, eMakedonia highlighted the Faculty of Sciences’ decision to honour my work on the accessibility guide.
+
+[Read the article in Greek](https://www.emakedonia.gr/vravia-aristias-2025-anaghnorisi-tis-erefnas-tis-didaskalias-kai-tis-koinonikis-prosforas-sto-apth){target="_blank" rel="noopener noreferrer"}
+
+### Theriac at the 2022 iGEM competition
+
+**Aristotle University of Thessaloniki and OT · 11 May 2022**
+
+The university’s announcement and OT’s coverage introduced Theriac, our team’s proposal to combine cancer detection and treatment in a single tool, with glioblastoma as the model for testing it.
+
+[Read the university announcement in Greek](https://www.auth.gr/press/theriac-to-ergo-antidoto-to-diagnostiko/){target="_blank" rel="noopener noreferrer"} · [Read the OT article in English](https://www.ot.gr/2022/05/11/english-edition/thessaloniki-u-students-with-innovative-solutions-against-cancer-in-global-competition/){target="_blank" rel="noopener noreferrer"}
