@@ -1,45 +1,147 @@
 ---
 title: "Curriculum Vitae"
+toc: true
+toc-title: "On this page"
 ---
+
+```{=html}
+<style>
+.cv-intro {display:flex;align-items:center;justify-content:space-between;gap:1rem;flex-wrap:wrap;margin-bottom:1.5rem}
+.cv-intro strong {font-size:1.35rem}
+.cv-item {margin:1.05rem 0;break-inside:avoid}
+.cv-item p {margin:.18rem 0}
+.cv-item .cv-date {float:right;color:#50657a;font-size:.9em;margin-left:1rem;font-variant-numeric:tabular-nums}
+@media screen and (max-width:700px){.cv-item .cv-date{float:none;display:block;margin:0}}
+@media print {
+  @page {margin:16mm;size:A4}
+  #quarto-header,#quarto-margin-sidebar,.nav-footer,.cv-screen,.anchorjs-link,footer{display:none!important}
+  body,main,#quarto-content{display:block!important;margin:0!important;padding:0!important;width:100%!important;max-width:none!important;font:10pt/1.32 Arial,sans-serif!important}
+  main h1{font-size:19pt!important} main h2{font-size:13pt!important;margin:10pt 0 4pt!important;break-after:avoid}
+  main p,main li{font-size:10pt!important;line-height:1.32!important}
+  .cv-item{margin:7pt 0} .cv-intro{margin:0}
+  #community{break-before:page}
+  a{color:inherit!important;text-decoration:none!important}
+}
+</style>
+<div class="cv-intro">
+  <div><strong>Stylianos Sfondylis</strong><br>MSc student in Biostatistics · University of Zurich</div>
+  <button type="button" class="btn btn-outline-primary cv-screen" onclick="window.print()">Print / Save as PDF</button>
+</div>
+```
 
 ## Education
 
-- **MSc in Biostatistics**, University of Zurich — September 2026–present
-- **BSc in Mathematics**, Aristotle University of Thessaloniki — October 2019–July 2024; grade 7.91/10 (13th of 137 graduates)
+::: {.cv-item}
+<span class="cv-date">Sep 2026 – Present</span> **MSc in Biostatistics** · University of Zurich
+:::
+
+::: {.cv-item}
+<span class="cv-date">Oct 2019 – Jul 2024</span> **BSc in Mathematics** · Aristotle University of Thessaloniki
+
+Graduated 13th out of 137 students with a grade of 7.91/10 (top 9.5%).
+:::
+
+## Research and presentations
+
+::: {.cv-item}
+<span class="cv-date">Mar 2025</span> **Mathematics education** · Conference presentation
+
+Sfondylis, S., & Moustakas, D. *From the Blackboard to Adventure: A Mathematical “Treasure Hunt” for Congruent Triangles.* 3rd Conference on Mathematics and Their Teaching, Thessaloniki. Published in the 2026 proceedings, pp. 63–76.
+:::
+
+::: {.cv-item}
+<span class="cv-date">2024</span> **Cancer metastasis** · Undergraduate project
+
+I used Markov chain models in R to study patterns of cancer spread using data from 3,827 autopsies. Supervised by Associate Professor Alexandra Papadopoulou.
+:::
+
+::: {.cv-item}
+<span class="cv-date">Oct 2021 – Oct 2022</span> **Team member and group leader** · iGEM Thessaloniki
+
+I contributed to Theriac, a synthetic biology project on glioblastoma, and coordinated media outreach and inclusion initiatives.
+:::
+
+[Explore research projects](research.qmd){.cv-screen}
 
 ## Professional experience
 
-- **EU Project Coordinator**, Aetoi Thessaloniki — December 2025–present. Educational materials, international partnerships, and European funding initiatives for inclusive sports.
-- **Customer Service**, Samsung — August–December 2025. Technical support and troubleshooting.
-- **Data Analyst**, PoliHome — August–November 2024. Data processing, Excel, and macros.
-- **Accreditation Panel Member**, Hellenic Authority for Higher Education — September 2021–September 2024. External evaluation of university departments and official reporting.
+::: {.cv-item}
+<span class="cv-date">Dec 2025 – Present</span> **EU Project Coordinator** · Aetoi Thessaloniki
 
-## Academic activities
+I develop educational resources for inclusive sports, work with international partners and support European funding applications, including Erasmus+ proposals.
+:::
 
-- **iGEM Thessaloniki**, team member and group leader — 2021–2022; silver medal.
-- **Mathematics teaching internship**, 1st High School of Evosmos — March–May 2023.
-- **Conference presentation**, 3rd Conference on Mathematics and Their Teaching — March 2025.
+::: {.cv-item}
+<span class="cv-date">Aug – Dec 2025</span> **Customer Service and Technical Support** · Samsung
+
+I helped customers troubleshoot devices and use Samsung products and services.
+:::
+
+::: {.cv-item}
+<span class="cv-date">Aug – Nov 2024</span> **Data Analyst** · PoliHome
+
+I processed and checked database records using Excel and macros.
+:::
+
+::: {.cv-item}
+<span class="cv-date">Sep 2021 – Sep 2024</span> **Accreditation Panel Member** · Hellenic Authority for Higher Education
+
+I evaluated university departments with international academic panels and co-wrote accreditation reports.
+:::
+
+[More about my work](experience.qmd){.cv-screen}
+
+## Teaching and community service {#community}
+
+::: {.cv-item}
+<span class="cv-date">May 2025 – Sep 2026</span> **Volunteer** · The Smile of the Child
+
+I trained to provide emotional support to children in hospital awaiting foster care.
+:::
+
+::: {.cv-item}
+<span class="cv-date">May 2025</span> **Volunteer** · Festival of Culinary Creation & Paralympic Sports
+
+I guided visitors and supported participants at sports and cultural activities in Thessaloniki.
+:::
+
+::: {.cv-item}
+<span class="cv-date">Oct 2023 – Jul 2024</span> **Social Policy Committee Member** · Faculty of Sciences, Aristotle University of Thessaloniki
+
+I supported students with disabilities and learning difficulties and created a video guide to accessible routes on campus.
+:::
+
+::: {.cv-item}
+<span class="cv-date">Jul 2023</span> **Volunteer Coordinator** · EARLI–JURE Conference
+
+I coordinated volunteers, managed a lecture hall and supported conference administration.
+:::
+
+::: {.cv-item}
+<span class="cv-date">Mar – May 2023</span> **Mathematics Teaching Intern** · 1st High School of Evosmos
+
+I observed 20 hours of classes, co-designed a two-hour lesson and taught a one-hour session using a board game.
+:::
 
 ## Selected awards
 
-- **School of Sciences, Aristotle University of Thessaloniki** — 2025 award for an accessibility video guide.
-- **School of Health Sciences, Aristotle University of Thessaloniki** — 2023 award recognizing the iGEM scientific project.
-- **iGEM Foundation** — 2022 silver medal.
+- **2025** · Social Contribution Award for the campus accessibility guide, Faculty of Sciences, Aristotle University of Thessaloniki.
+- **2023** · Team award for iGEM Thessaloniki’s contribution to medicine, Faculty of Health Sciences, Aristotle University of Thessaloniki.
+- **2022** · Silver medal for Theriac, international iGEM competition, Paris.
+
+[All awards and honors](awards.qmd){.cv-screen}
 
 ## Technical skills
 
-**Programming and analysis:** R, Python, Excel, SPSS, MATLAB; basic C++.
+- **Programming and statistical analysis** · R, Python, SPSS, MATLAB and basic C++.
+- **Data processing** · Advanced Excel, including macros.
 
 ## Languages
 
-Greek (native), English (C2; IELTS Academic 8/9), German (Goethe B1/B2 skills as reported in CV).
+- **Greek** · Native
+- **English** · C2 (NOCN) · IELTS Academic 8.0/9.0 (2025)
+- **German** · B2 speaking and writing · B1 listening and reading (Goethe)
 
-*A downloadable CV can be added after reviewing the version intended for public distribution.*
+## References
 
-## References & Letters of Recommendation
-
-Academic and professional letters of recommendation are available upon request from:
-
-- Faculty members at Aristotle University of Thessaloniki.
-- European project coordination supervisors.
-- PoliHome.
+Academic and professional references are available on request from faculty at Aristotle University of Thessaloniki, European project supervisors and PoliHome.
