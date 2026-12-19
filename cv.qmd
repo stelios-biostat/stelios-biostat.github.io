@@ -1,7 +1,6 @@
 ---
 title: "Curriculum Vitae"
-toc: true
-toc-title: "On this page"
+toc: false
 ---
 
 ```{=html}
